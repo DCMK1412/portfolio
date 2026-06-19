@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Responsive Web Project - Home Page">
+    <meta name="author" content="Web Developer">
+    <title>Home - Responsive Web Project</title>
+    
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Skip to Main Content Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-square"></i> WebProject
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="calculator.html">Calculator</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="form.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-title">
+        <div class="container">
+            <h1 id="hero-title" class="display-4 fw-bold">
+                Welcome to <span class="typing-text">My Portfolio Website</span>
+            </h1>
+            <p class="lead">I'm Anas, an Information Technology Engineer passionate about AI, Django, .Net, and Web Development.</p>
+            <a href="#features" class="btn btn-light btn-lg">Explore Features</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" aria-labelledby="features-title">
+        <div class="container">
+            <h2 id="features-title" class="section-title">Project Features</h2>
+            <div class="row g-4">
+                <!-- Portfolio Card -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="card-icon">
+                                <i class="bi bi-person-workspace"></i>
+                            </div>
+                            <h3 class="card-title">Portfolio</h3>
+                            <p class="card-text">Learn more about my skills, projects, and technical background.</p>
+                            <a href="portfolio.html" class="btn btn-primary">View Portfolio</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="card-icon">
+                                <i class="bi bi-journal-text"></i>
+                            </div>
+                            <h3 class="card-title">Blog</h3>
+                            <p class="card-text">Technical articles and learning notes from my software development journey.</p>
+                            <a href="blog.html" class="btn btn-primary">Read Blog</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Products Card -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="card-icon">
+                                <i class="bi bi-cart"></i>
+                            </div>
+                            <h3 class="card-title">Products</h3>
+                            <p class="card-text">A sample product gallery demonstrating Bootstrap and JavaScript functionality.</p>
+                            <a href="products.html" class="btn btn-primary">Shop Products</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Calculator Card -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="card-icon">
+                                <i class="bi bi-calculator"></i>
+                            </div>
+                            <h3 class="card-title">Calculator</h3>
+                            <p class="card-text">A simple calculator built using JavaScript.</p>
+                            <a href="calculator.html" class="btn btn-primary">Calculate</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Card -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="card-icon">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+                            <h3 class="card-title">Contact Form</h3>
+                            <p class="card-text">Contact me through the interactive consultation form.</p>
+                            <a href="form.html" class="btn btn-primary">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technologies Card -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="card-icon">
+                                <i class="bi bi-layers"></i>
+                            </div>
+                            <h3 class="card-title">Technologies</h3>
+                            <p class="card-text">Built with HTML5, CSS3, Bootstrap 5, and JavaScript for modern web development.</p>
+                            <a href="#technologies" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section - Trust Indicators -->
+    <section class="stats-section" aria-labelledby="stats-title">
+        <div class="container">
+            <h2 id="stats-title" class="section-title">Summary</h2>
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="5">0</div>
+                        <div class="stat-label">AI Projects</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="2">0</div>
+                        <div class="stat-label">Web Projects</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="100">0</div>
+                        <div class="stat-label">% Learning Mindset</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Project Overview Section -->
+    <section id="technologies" class="bg-light" aria-labelledby="technologies-title">
+        <div class="container">
+            <h2 id="technologies-title" class="section-title">Project Overview</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h3>About This Project</h3>
+                    <p class="lead">This project was developed as part of a frontend development assessment using HTML5, CSS3, Bootstrap 5, and JavaScript.</p>
+                    <p>This project showcases:</p>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-check-circle text-success me-2"></i> Semantic HTML5 structure</li>
+                        <li><i class="bi bi-check-circle text-success me-2"></i> CSS3 custom styling with variables</li>
+                        <li><i class="bi bi-check-circle text-success me-2"></i> Bootstrap 5 responsive framework</li>
+                        <li><i class="bi bi-check-circle text-success me-2"></i> Interactive JavaScript features</li>
+                        <li><i class="bi bi-check-circle text-success me-2"></i> Mobile-first responsive design</li>
+                        <li><i class="bi bi-check-circle text-success me-2"></i> Clean, maintainable code structure</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h4 class="card-title">Key Features</h4>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span>Responsive Design</span>
+                                    <span>100%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" role="progressbar" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span>Bootstrap Integration</span>
+                                    <span>100%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar bg-success" role="progressbar" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span>JavaScript Functionality</span>
+                                    <span>100%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar bg-info" role="progressbar" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span>Code Quality</span>
+                                    <span>100%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar bg-warning" role="progressbar" style="width: 100%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    </main>
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>About Us</h5>
+                    <p>A modern web development project showcasing responsive design and interactive features using HTML5, CSS3, Bootstrap 5, and JavaScript.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="calculator.html">Calculator</a></li>
+                        <li><a href="form.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-envelope me-2"></i> anasissa4100@gmail.com</li>
+                        <li><i class="bi bi-telephone me-2"></i> +963 935 889 281</li>
+                        <li><i class="bi bi-geo-alt me-2"></i> Damascus, Syria</li>
+                    </ul>
+                    <div class="mt-3">
+                        <a href="https://www.github.com/DCMK1412" class="me-3"><i class="bi bi-github"></i></a>
+                        <a href="#" class="me-3"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="me-3"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="mt-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Anas Issa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Common JavaScript -->
+    <script src="js/common.js"></script>
+    
+    <!-- Home Page JavaScript -->
+    <script src="js/home.js"></script>
+</body>
+</html>

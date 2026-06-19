@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calculator Page - Responsive Web Project">
+    <meta name="author" content="Web Developer">
+    <title>Calculator - Responsive Web Project</title>
+    
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Skip to Main Content Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-square"></i> WebProject
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="calculator.html">Calculator</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="form.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-title">
+        <div class="container">
+            <h1 id="hero-title" class="display-4 fw-bold">
+                <span class="typing-text">Calculator</span>
+            </h1>
+            <p class="lead">A fully functional calculator for your mathematical needs</p>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6 col-md-8">
+                    <div class="calculator-container">
+                        <h3 class="text-center mb-4">Online Calculator</h3>
+                        
+                        <!-- Calculator Display -->
+                        <output id="calculatorDisplay" class="calculator-display" for="calculator-buttons">0</output>
+                        
+                        <!-- Calculator Buttons -->
+                        <div class="calculator-buttons" id="calculator-buttons" role="group" aria-label="Calculator buttons">
+                            <button class="calculator-btn clear" data-action="clear" aria-label="Clear">C</button>
+                            <button class="calculator-btn clear" data-action="backspace" aria-label="Backspace">⌫</button>
+                            <button class="calculator-btn operator" data-action="percent" aria-label="Percent">%</button>
+                            <button class="calculator-btn operator" data-action="divide" aria-label="Divide">÷</button>
+                            
+                            <button class="calculator-btn number" data-value="7" aria-label="7">7</button>
+                            <button class="calculator-btn number" data-value="8" aria-label="8">8</button>
+                            <button class="calculator-btn number" data-value="9" aria-label="9">9</button>
+                            <button class="calculator-btn operator" data-action="multiply" aria-label="Multiply">×</button>
+                            
+                            <button class="calculator-btn number" data-value="4" aria-label="4">4</button>
+                            <button class="calculator-btn number" data-value="5" aria-label="5">5</button>
+                            <button class="calculator-btn number" data-value="6" aria-label="6">6</button>
+                            <button class="calculator-btn operator" data-action="subtract" aria-label="Subtract">−</button>
+                            
+                            <button class="calculator-btn number" data-value="1" aria-label="1">1</button>
+                            <button class="calculator-btn number" data-value="2" aria-label="2">2</button>
+                            <button class="calculator-btn number" data-value="3" aria-label="3">3</button>
+                            <button class="calculator-btn operator" data-action="add" aria-label="Add">+</button>
+                            
+                            <button class="calculator-btn number" data-value="0" aria-label="0">0</button>
+                            <button class="calculator-btn number" data-action="decimal" aria-label="Decimal point">.</button>
+                            <button class="calculator-btn number" data-action="sign" aria-label="Toggle sign">±</button>
+                            <button class="calculator-btn equals" data-action="equals" aria-label="Equals">=</button>
+                        </div>
+                        
+                        <!-- Calculator History -->
+                        <div class="mt-4">
+                            <h5 class="mb-2">History</h5>
+                            <div id="calculatorHistory" class="bg-light p-3 rounded" style="max-height: 150px; overflow-y: auto;" aria-live="polite" aria-atomic="true" aria-label="Calculation history">
+                                <p class="text-muted mb-0">No calculations yet</p>
+                            </div>
+                            <button class="btn btn-outline-danger btn-sm mt-2" id="clearHistoryBtn">
+                                <i class="bi bi-trash"></i> Clear History
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="bg-light" aria-labelledby="features-title">
+        <div class="container">
+            <h2 id="features-title" class="section-title">Calculator Features</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <div class="card-icon mb-3">
+                                <i class="bi bi-calculator"></i>
+                            </div>
+                            <h5 class="card-title">Basic Operations</h5>
+                            <p class="card-text">Perform addition, subtraction, multiplication, and division with ease.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <div class="card-icon mb-3">
+                                <i class="bi bi-clock-history"></i>
+                            </div>
+                            <h5 class="card-title">Calculation History</h5>
+                            <p class="card-text">View your recent calculations and track your mathematical operations.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <div class="card-icon mb-3">
+                                <i class="bi bi-phone"></i>
+                            </div>
+                            <h5 class="card-title">Responsive Design</h5>
+                            <p class="card-text">Works perfectly on all devices - desktop, tablet, and mobile.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <!-- <section class="testimonials-section" aria-labelledby="testimonials-title">
+        <div class="container">
+            <h2 id="testimonials-title" class="section-title">What Users Say</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">"This calculator is perfect for quick calculations. Clean interface and works flawlessly on my phone."</p>
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=70&h=70&fit=crop&crop=face" alt="Emily Chen" class="testimonial-avatar">
+                        <div class="testimonial-author">Emily Chen</div>
+                        <div class="testimonial-role">Student</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">"Love the history feature! It's so helpful to track my calculations. Best online calculator I've used."</p>
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=70&h=70&fit=crop&crop=face" alt="Michael Brown" class="testimonial-avatar">
+                        <div class="testimonial-author">Michael Brown</div>
+                        <div class="testimonial-role">Engineer</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+                        <p class="testimonial-text">"Simple, fast, and accurate. The keyboard shortcuts make it even more efficient for daily use."</p>
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=70&h=70&fit=crop&crop=face" alt="Sarah Davis" class="testimonial-avatar">
+                        <div class="testimonial-author">Sarah Davis</div>
+                        <div class="testimonial-role">Accountant</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    </main>
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>About Calculator</h5>
+                    <p>A simple yet powerful online calculator for everyday mathematical calculations. Built with clean code and modern design principles.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="calculator.html">Calculator</a></li>
+                        <li><a href="form.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Keyboard Shortcuts</h5>
+                    <ul class="list-unstyled">
+                        <li><strong>0-9:</strong> Numbers</li>
+                        <li><strong>+ - * /:</strong> Operations</li>
+                        <li><strong>Enter:</strong> Equals</li>
+                        <li><strong>Escape:</strong> Clear</li>
+                        <li><strong>Backspace:</strong> Delete</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Anas Issa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Common JavaScript -->
+    <script src="js/common.js"></script>
+    
+    <!-- Home Page JavaScript (for typing animation) -->
+    <script src="js/home.js"></script>
+    
+    <!-- Calculator JavaScript -->
+    <script src="js/calculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Products Page - Responsive Web Project">
+    <meta name="author" content="Web Developer">
+    <title>Products - Responsive Web Project</title>
+    
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Skip to Main Content Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-square"></i> WebProject
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="calculator.html">Calculator</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="form.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-title">
+        <div class="container">
+            <h1 id="hero-title" class="display-4 fw-bold">
+                Our <span class="typing-text">Products</span>
+            </h1>
+            <p class="lead">Discover our amazing collection of products</p>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Counter -->
+    <div class="cart-counter" aria-live="polite" aria-atomic="true">
+        <i class="bi bi-cart-fill" aria-hidden="true"></i> Cart: <span id="cartCount">0</span>
+    </div>
+
+    <!-- Products Section -->
+    <section aria-labelledby="products-title">
+        <div class="container">
+            <h2 id="products-title" class="section-title">Product Gallery</h2>
+            <div class="row g-4">
+                <!-- Product 1 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=200&fit=crop" class="card-img-top" alt="Wireless Headphones">
+                        <div class="card-body">
+                            <div class="card-icon-sm mb-3">
+                                <i class="bi bi-headphones"></i>
+                            </div>
+                            <h5 class="card-title">Wireless Headphones</h5>
+                            <p class="card-text">Premium wireless headphones with noise cancellation and 30-hour battery life.</p>
+                            <div class="product-price">$199.99</div>
+                            <button class="btn btn-primary add-to-cart-btn" data-product="Wireless Headphones" data-price="199.99" aria-label="Add Wireless Headphones to cart">
+                                <i class="bi bi-cart-plus" aria-hidden="true"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card product-card h-100">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=200&fit=crop"
+     class="card-img-top"
+     alt="Smart Watch">
+                        <div class="card-body">
+                            <div class="card-icon-sm mb-3">
+                                <i class="bi bi-watch"></i>
+                            </div>
+                            <h5 class="card-title">Smart Watch</h5>
+                            <p class="card-text">Advanced smartwatch with fitness tracking, heart rate monitor, and GPS.</p>
+                            <div class="product-price">$299.99</div>
+                            <button class="btn btn-primary add-to-cart-btn" data-product="Smart Watch" data-price="299.99" aria-label="Add Smart Watch to cart">
+                                <i class="bi bi-cart-plus" aria-hidden="true"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=300&h=200&fit=crop" class="card-img-top" alt="Laptop Stand">
+                        <div class="card-body">
+                            <div class="card-icon-sm mb-3">
+                                <i class="bi bi-laptop"></i>
+                            </div>
+                            <h5 class="card-title">Laptop Stand</h5>
+                            <p class="card-text">Ergonomic aluminum laptop stand for better posture and cooling.</p>
+                            <div class="product-price">$49.99</div>
+                            <button class="btn btn-primary add-to-cart-btn" data-product="Laptop Stand" data-price="49.99" aria-label="Add Laptop Stand to cart">
+                                <i class="bi bi-cart-plus" aria-hidden="true"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1625948515291-69613d9a69f1?w=300&h=200&fit=crop" class="card-img-top" alt="USB-C Hub">
+                        <div class="card-body">
+                            <div class="card-icon-sm mb-3">
+                                <i class="bi bi-usb-c"></i>
+                            </div>
+                            <h5 class="card-title">USB-C Hub</h5>
+                            <p class="card-text">Multi-port USB-C hub with HDMI, USB 3.0, and SD card reader.</p>
+                            <div class="product-price">$39.99</div>
+                            <button class="btn btn-primary add-to-cart-btn" data-product="USB-C Hub" data-price="39.99" aria-label="Add USB-C Hub to cart">
+                                <i class="bi bi-cart-plus" aria-hidden="true"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1587829741301-dc798b91a603?w=300&h=200&fit=crop" class="card-img-top" alt="Mechanical Keyboard">
+                        <div class="card-body">
+                            <div class="card-icon-sm mb-3">
+                                <i class="bi bi-keyboard"></i>
+                            </div>
+                            <h5 class="card-title">Mechanical Keyboard</h5>
+                            <p class="card-text">RGB mechanical keyboard with cherry switches and programmable keys.</p>
+                            <div class="product-price">$149.99</div>
+                            <button class="btn btn-primary add-to-cart-btn" data-product="Mechanical Keyboard" data-price="149.99" aria-label="Add Mechanical Keyboard to cart">
+                                <i class="bi bi-cart-plus" aria-hidden="true"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=300&h=200&fit=crop" class="card-img-top" alt="Wireless Mouse">
+                        <div class="card-body">
+                            <div class="card-icon-sm mb-3">
+                                <i class="bi bi-mouse"></i>
+                            </div>
+                            <h5 class="card-title">Wireless Mouse</h5>
+                            <p class="card-text">Ergonomic wireless mouse with precision tracking and long battery life.</p>
+                            <div class="product-price">$59.99</div>
+                            <button class="btn btn-primary add-to-cart-btn" data-product="Wireless Mouse" data-price="59.99" aria-label="Add Wireless Mouse to cart">
+                                <i class="bi bi-cart-plus" aria-hidden="true"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=300&h=200&fit=crop" class="card-img-top" alt="Portable Charger">
+                        <div class="card-body">
+                            <div class="card-icon-sm mb-3">
+                                <i class="bi bi-battery-charging"></i>
+                            </div>
+                            <h5 class="card-title">Portable Charger</h5>
+                            <p class="card-text">20000mAh portable power bank with fast charging for all devices.</p>
+                            <div class="product-price">$44.99</div>
+                            <button class="btn btn-primary add-to-cart-btn" data-product="Portable Charger" data-price="44.99" aria-label="Add Portable Charger to cart">
+                                <i class="bi bi-cart-plus" aria-hidden="true"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=300&h=200&fit=crop" class="card-img-top" alt="Webcam HD">
+                        <div class="card-body">
+                            <div class="card-icon-sm mb-3">
+                                <i class="bi bi-camera-video"></i>
+                            </div>
+                            <h5 class="card-title">Webcam HD</h5>
+                            <p class="card-text">1080p HD webcam with auto-focus and built-in microphone.</p>
+                            <div class="product-price">$79.99</div>
+                            <button class="btn btn-primary add-to-cart-btn" data-product="Webcam HD" data-price="79.99" aria-label="Add Webcam HD to cart">
+                                <i class="bi bi-cart-plus" aria-hidden="true"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" aria-labelledby="testimonials-title">
+        <div class="container">
+            <h2 id="testimonials-title" class="section-title">What Customers Say</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">"Amazing products at great prices! The wireless headphones I bought exceeded my expectations. Fast shipping and excellent customer service."</p>
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=70&h=70&fit=crop&crop=face" alt="Robert Johnson" class="testimonial-avatar">
+                        <div class="testimonial-author">Robert Johnson</div>
+                        <div class="testimonial-role">Verified Buyer</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">"The smart watch is fantastic! Battery life is incredible and the fitness tracking features are spot on. Highly recommend this store."</p>
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=70&h=70&fit=crop&crop=face" alt="Maria Garcia" class="testimonial-avatar">
+                        <div class="testimonial-author">Maria Garcia</div>
+                        <div class="testimonial-role">Verified Buyer</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+                        <p class="testimonial-text">"Great quality products and the mechanical keyboard is a dream to type on. Will definitely be ordering more accessories from here."</p>
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=70&h=70&fit=crop&crop=face" alt="James Wilson" class="testimonial-avatar">
+                        <div class="testimonial-author">James Wilson</div>
+                        <div class="testimonial-role">Verified Buyer</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Summary Section -->
+    <section class="cart-section" aria-labelledby="cart-title">
+        <div class="container">
+            <div class="cart-icon-header mb-4">
+                <i class="bi bi-cart-check"></i>
+            </div>
+            <h2 id="cart-title" class="section-title text-center">Shopping Cart</h2>
+            <div class="row mt-4">
+                <div class="col-lg-8">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-bag me-2"></i>Your Cart Items</h5>
+                            <div id="cartItems" aria-live="polite" aria-atomic="true">
+                                <p class="text-muted">Your cart is empty. Add some products!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-receipt me-2"></i>Cart Summary</h5>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Total Items:</span>
+                                <span id="totalItems" class="fw-bold">0</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-3">
+                                <span>Total Price:</span>
+                                <span id="totalPrice" class="fw-bold text-primary">$0.00</span>
+                            </div>
+                            <button class="btn btn-primary w-100 mb-2" id="checkoutBtn">
+                                <i class="bi bi-credit-card"></i> Checkout
+                            </button>
+                            <button class="btn btn-outline-danger w-100" id="clearCartBtn">
+                                <i class="bi bi-trash"></i> Clear Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>About Our Store</h5>
+                    <p>We offer high-quality tech products at competitive prices. Shop with confidence and enjoy fast shipping and excellent customer service.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="calculator.html">Calculator</a></li>
+                        <li><a href="form.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Customer Service</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Anas Issa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Common JavaScript -->
+    <script src="js/common.js"></script>
+    
+    <!-- Home Page JavaScript (for typing animation) -->
+    <script src="js/home.js"></script>
+    
+    <!-- Products JavaScript -->
+    <script src="js/products.js"></script>
+</body>
+</html>
